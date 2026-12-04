@@ -117,7 +117,7 @@ The core of this project: turning one incident into a **long-term security plan*
 
 ## 👤 Author
 
-**Mohamed Kotb** — aspiring IT Support / Cybersecurity professional
+**Mohamed Kotb** — aspiring Red Team operator & Ethical Hacker
 🔗 [LinkedIn](https://linkedin.com/in/mohamed-kotb-a13607444) · 💻 [GitHub](https://github.com/mohamedkotb-dev)
 
 *Built as part of the Google Cybersecurity Certificate.*
